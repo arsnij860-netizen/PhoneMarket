@@ -193,6 +193,65 @@ header{background:#0c1420f2;border-bottom:1px solid #29394c;box-shadow:0 10px 35
 @media(min-width:680px){.topstats{grid-template-columns:repeat(4,minmax(0,1fr))}.wrap{padding:24px 22px 40px}.nav{left:50%;right:auto;transform:translateX(-50%);width:min(720px,calc(100% - 32px))}.nav button{font-size:11px}}
 @media(max-width:420px){.wrap{padding:13px 11px 26px}.hero-game{padding:16px;border-radius:19px}.hero-game h2{font-size:24px}.card{padding:12px}.nav{left:5px;right:5px;gap:1px}.nav button{font-size:9px}.nav button span{font-size:17px}.pagehead{font-size:24px}}
 
+
+/* Screen architecture: each game area has its own layout and interaction hierarchy */
+.wrap{max-width:1120px;padding:24px 20px 112px}
+.app-shell-head{display:flex;justify-content:space-between;align-items:flex-end;gap:14px;margin-bottom:20px}
+.screen-eyebrow{font-size:10px;font-weight:900;letter-spacing:1.8px;color:#75b9ff;text-transform:uppercase;margin-bottom:7px}
+.screen-title{font-size:clamp(26px,4vw,36px);line-height:1.05;font-weight:900;letter-spacing:-1.3px;margin:0;color:#f5f8ff}
+.screen-desc{font-size:13px;color:#9eafc5;margin-top:8px;max-width:600px;line-height:1.5}
+.screen-counter{padding:10px 14px;border:1px solid #334b67;border-radius:13px;background:#142236;color:#c5d8ed;font-size:12px;white-space:nowrap}
+.screen-kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0 20px}
+.screen-kpi{padding:14px;border:1px solid #2a405a;border-radius:15px;background:linear-gradient(145deg,#17283c,#111d2d)}
+.screen-kpi span{display:block;color:#94a9c1;font-size:10px;text-transform:uppercase;letter-spacing:.8px}
+.screen-kpi b{display:block;margin-top:5px;font-size:21px;color:#f3f7fd;letter-spacing:-.4px}
+.screen-kpi em{display:block;font-style:normal;color:#6fdfb1;font-size:11px;margin-top:3px}
+.workspace-grid{display:grid;grid-template-columns:minmax(0,1fr) 285px;gap:16px;align-items:start}
+.workspace-main{min-width:0}.workspace-side{position:sticky;top:150px}
+.workspace-panel{background:#121e2d;border:1px solid #2c4056;border-radius:18px;padding:16px;margin-bottom:13px}
+.workspace-panel h3{margin:0 0 6px;font-size:15px}.workspace-panel p{margin:0;color:#9aadc2;font-size:12px;line-height:1.5}
+.inventory-toolbar{display:grid;grid-template-columns:minmax(0,1fr) 180px;gap:9px;margin:16px 0}
+.inventory-list{display:grid;gap:11px}
+.inventory-item{display:grid;grid-template-columns:94px minmax(0,1fr);gap:14px;padding:14px;border:1px solid #2d4159;border-radius:18px;background:linear-gradient(145deg,#172538,#111d2b);min-width:0}
+.inventory-art{display:grid;place-items:center;min-height:130px;border-radius:13px;background:radial-gradient(circle at 50% 20%,#2c4968,#101b29 70%);overflow:hidden}
+.inventory-art .phone-art{width:76px;height:112px}
+.inventory-info{min-width:0}.inventory-title{font-size:16px;font-weight:850;line-height:1.25;color:#f1f6fc}.inventory-sub{font-size:11px;color:#91a7be;margin-top:4px}
+.inventory-value{font-size:20px;font-weight:900;color:#6fe0b0;letter-spacing:-.5px;margin:9px 0}
+.inventory-tags{display:flex;gap:5px;flex-wrap:wrap;margin:7px 0}
+.inventory-actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:11px}
+.inventory-actions .btn{flex:1;min-width:110px}
+.side-number{font-size:24px;font-weight:900;letter-spacing:-.7px;margin:5px 0;color:#f4f8ff}
+.side-row{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid #2a3c51;font-size:12px;color:#a6b8cc}
+.side-row:last-child{border:0}.side-row b{color:#eaf1fa}
+.listing-board{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.listing-item{overflow:hidden;border:1px solid #2e435b;border-radius:18px;background:#142131}
+.listing-visual{height:150px;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 25%,#2c4a6b,#111d2c 70%);position:relative}
+.listing-visual .phone-art{height:126px;width:86px}
+.listing-body{padding:14px}.listing-title{font-weight:850;font-size:15px}.listing-price{font-size:21px;font-weight:900;color:#6ce0ae;margin:7px 0}
+.listing-state{font-size:10px;color:#9fb1c5}.listing-controls{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:7px;margin-top:12px}
+.chat-inbox{display:grid;gap:10px}
+.chat-ticket{display:grid;grid-template-columns:42px minmax(0,1fr);gap:12px;padding:14px;border:1px solid #2e435b;border-radius:17px;background:#152335}
+.chat-avatar{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;font-size:17px;font-weight:900;background:linear-gradient(145deg,#426a96,#253b59);color:white}
+.chat-ticket-head{display:flex;justify-content:space-between;gap:8px;align-items:center}.chat-ticket-head b{font-size:14px}.chat-time{font-size:10px;color:#8196ad}
+.chat-topic{font-size:10px;color:#83baff;margin-top:3px}.chat-message{padding:11px 12px;border-radius:12px;background:#0e1927;border:1px solid #293d54;color:#e3edf8;font-size:13px;line-height:1.45;margin:10px 0}
+.chat-replies{display:flex;gap:7px;flex-wrap:wrap}.chat-replies .btn{flex:1;min-width:145px}
+.management-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.management-card{padding:17px;border-radius:18px;border:1px solid #2e455e;background:linear-gradient(145deg,#182b40,#111e2d)}
+.management-card .management-icon{width:42px;height:42px;display:grid;place-items:center;border-radius:13px;background:#25425f;color:#cbe4ff;font-size:21px;margin-bottom:12px}
+.management-card h3{font-size:15px;margin:0 0 6px}.management-card p{font-size:12px;color:#9cafc4;line-height:1.5;min-height:38px;margin:0}
+.management-card .management-cost{font-size:20px;font-weight:900;color:#70dfb2;margin:12px 0}
+.workshop-queue{display:grid;gap:9px}
+.workshop-job{padding:14px;border:1px solid #31465d;border-radius:15px;background:#152435}
+.workshop-job-head{display:flex;justify-content:space-between;gap:8px;align-items:center}
+.workshop-job-head b{font-size:14px}.job-status{font-size:10px;padding:5px 8px;border-radius:99px;background:#263f58;color:#c5ddf4}
+.empty-workspace{padding:36px 18px;text-align:center;border:1px dashed #3b5068;border-radius:18px;background:#111d2b;color:#9fb2c7}
+.empty-workspace strong{display:block;color:#edf4fc;font-size:16px;margin-bottom:7px}
+.nav{justify-content:flex-start;overflow-x:auto;scrollbar-width:none;left:50%;right:auto;transform:translateX(-50%);width:min(920px,calc(100% - 24px));border:1px solid #354b63;border-radius:20px;bottom:calc(8px + env(safe-area-inset-bottom));padding:7px;background:#0e1928f5;box-shadow:0 15px 40px #0008}
+.nav::-webkit-scrollbar{display:none}.nav button{flex:1 0 76px;min-width:76px;min-height:58px;border-radius:13px;font-size:10px}
+.nav button.active{background:linear-gradient(145deg,#2c4e70,#1b3148);color:#f4f8ff;box-shadow:inset 0 0 0 1px #50779d}
+@media(max-width:760px){.workspace-grid{grid-template-columns:1fr}.workspace-side{position:static;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.workspace-side .workspace-panel{margin:0}.listing-board{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.wrap{padding:16px 11px 110px}.app-shell-head{align-items:flex-start}.screen-counter{font-size:10px;padding:8px}.screen-kpis{gap:7px}.screen-kpi{padding:10px}.screen-kpi b{font-size:17px}.inventory-toolbar{grid-template-columns:1fr}.inventory-item{grid-template-columns:70px minmax(0,1fr);gap:10px;padding:10px}.inventory-art{min-height:112px}.inventory-art .phone-art{width:61px;height:96px}.inventory-title{font-size:14px}.inventory-value{font-size:17px}.inventory-actions .btn{min-width:100%;}.listing-board{grid-template-columns:1fr}.listing-visual{height:130px}.management-grid{grid-template-columns:1fr}.workspace-side{grid-template-columns:1fr}.chat-replies .btn{min-width:100%}}
+
 </style><style>/* PhoneMarket 3.0 — complete visual overhaul */
 :root{color-scheme:dark;--bg:#0b0e12;--panel:#151a20;--panel2:#1d242c;--text:#f4f6f7;--muted:#9ba6ad;--blue:#b7f36b;--green:#b7f36b;--red:#ff7777;--line:#2a333b}
 html,body{background:#0b0e12!important;color:#f4f6f7!important;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif!important}body{padding-bottom:104px;background-image:radial-gradient(ellipse at 10% 0%,#283b242b,transparent 35%)!important}
@@ -356,6 +415,74 @@ renderNav=function(){
 render=function(){ensureDailyContracts();renderBeforeContracts();if(tab==='tasks')renderTasks();renderNav();};
 const dashboardBeforeTradeIn=renderDashboard;
 renderDashboard=function(){dashboardBeforeTradeIn();const a=$('app');if(a&&!$('tradein-quick')){const node=document.createElement('section');node.id='tradein-quick';node.className='card';node.innerHTML='<div class="phonehead"><div class="phoneicon">↔</div><div style="flex:1"><h3>Программа Trade-in</h3><div class="muted">Выкупай смартфоны у клиентов дешевле рынка. Устройство попадёт на склад с возможным скрытым дефектом.</div></div></div><button class="btn full" onclick="tradeIn()">Выкупить случайный смартфон</button>';const footer=a.querySelector('.dash-footer');if(footer)footer.before(node);else a.append(node)}};
+
+
+function screenHead(kicker,title,desc,counter){return '<div class="app-shell-head"><div><div class="screen-eyebrow">'+kicker+'</div><h1 class="screen-title">'+title+'</h1><div class="screen-desc">'+desc+'</div></div>'+(counter?'<div class="screen-counter">'+counter+'</div>':'')+'</div>'}
+function phoneTags(p){return '<div class="inventory-tags"><span class="tag">'+esc(p.condition||'Б/у')+'</span><span class="tag">'+(p.memory||128)+' ГБ</span><span class="tag">АКБ '+(p.battery||85)+'%</span>'+(p.defects&&p.defects.length?'<span class="tag bad">'+p.defects.length+' неиспр.</span>':'')+'</div>'}
+function renderStockScreen(){
+ const a=$('app'),items=(s.phones||[]).filter(p=>p.status==='Склад'),repairing=(s.phones||[]).filter(p=>p.status==='Ремонт'),listed=(s.phones||[]).filter(p=>p.status==='Объявление');
+ a.innerHTML=screenHead('УПРАВЛЕНИЕ ЗАПАСАМИ','Склад устройств','Здесь каждый смартфон проходит проверку, подготовку и оценку перед продажей.',items.length+' на складе')+
+ '<div class="screen-kpis"><div class="screen-kpi"><span>Готовы к работе</span><b>'+items.length+'</b><em>можно выставить</em></div><div class="screen-kpi"><span>В мастерской</span><b>'+repairing.length+'</b><em>идёт ремонт</em></div><div class="screen-kpi"><span>На витрине</span><b>'+listed.length+'</b><em>ждут покупателей</em></div></div>'+
+ '<div class="workspace-grid"><div class="workspace-main"><div class="inventory-toolbar"><input class="field" placeholder="Найти устройство на складе…" oninput="stockSearch=this.value;renderStockItems()"><select class="field" onchange="stockSort=this.value;renderStockItems()"><option value="all">Все устройства</option><option value="defects">С неисправностями</option><option value="ready">Без известных дефектов</option></select></div><div id="inventory-list" class="inventory-list">'+stockItemsHtml(items)+'</div></div><aside class="workspace-side"><div class="workspace-panel"><h3>Стоимость запасов</h3><div class="side-number">'+money(items.reduce((n,p)=>n+(Number(p.market)||0),0))+'</div><p>Оценочная рыночная стоимость телефонов, которые сейчас лежат на складе.</p></div><div class="workspace-panel"><h3>Совет по складу</h3><p>Сначала проводи диагностику, затем сравнивай стоимость ремонта с возможной ценой продажи. Не вкладывайся в убыточные устройства.</p><button class="btn secondary full" onclick="go(\'workshop\')">Открыть мастерскую</button></div></aside></div>';
+}
+let stockSearch='',stockSort='all';
+function stockItemsHtml(items){let arr=items.filter(p=>(p.model+' '+p.brand).toLowerCase().includes(stockSearch.toLowerCase()));if(stockSort==='defects')arr=arr.filter(p=>p.defects&&p.defects.length);if(stockSort==='ready')arr=arr.filter(p=>!p.defects||!p.defects.length);return arr.map(p=>'<article class="inventory-item"><div class="inventory-art">'+phoneArt(p,false)+'</div><div class="inventory-info"><div class="inventory-title">'+esc(p.model)+'</div><div class="inventory-sub">'+esc(p.brand||'')+' · '+esc(p.color||'')+' · себестоимость '+money(p.cost||0)+'</div><div class="inventory-value">'+money(p.market||p.cost||0)+'</div>'+phoneTags(p)+'<div class="inventory-actions"><button class="btn secondary" onclick="diagnose(\''+p.id+'\')">Проверить · 150 ₽</button><button class="btn" onclick="repairPick(\''+p.id+'\')">Ремонт</button><button class="btn secondary" onclick="stockPublishPrompt(\''+p.id+'\')">Выставить на продажу</button></div></div></article>').join('')||'<div class="empty-workspace"><strong>Здесь пока пусто</strong>Купи смартфон на рынке или дождись доставки, чтобы он появился на складе.<button class="btn full" onclick="go(\'market\')">Перейти на рынок</button></div>'}
+function renderStockItems(){const el=$('inventory-list');if(el)el.innerHTML=stockItemsHtml((s.phones||[]).filter(p=>p.status==='Склад'))}
+function stockPublishPrompt(pid){const p=findPhone(pid);if(!p)return;const price=Math.round((p.market||p.cost||1000)*1.1);$('modalroot').innerHTML='<div class="modalbg" onclick="if(event.target===this)closeModal()"><div class="modal"><div class="screen-eyebrow">НОВОЕ ОБЪЯВЛЕНИЕ</div><h2>'+esc(p.model)+'</h2><p class="muted">Укажи цену, по которой хочешь выставить смартфон.</p><label class="small">Цена продажи, ₽</label><input id="stock-publish-price" class="field" type="number" min="1" value="'+price+'"><button class="btn full" onclick="const v=Number(document.getElementById(\'stock-publish-price\').value);closeModal();publish(\''+p.id+'\',v)">Опубликовать объявление</button><button class="btn secondary full" onclick="closeModal()">Отмена</button></div></div>'}
+function renderListingsScreen(){
+ const a=$('app'),items=s.listings||[],active=items.length;
+ a.innerHTML=screenHead('ТОРГОВАЯ ПЛОЩАДКА','Мои продажи','Управляй витриной, корректируй цены и следи за спросом.',active+' объявлений')+
+ '<div class="screen-kpis"><div class="screen-kpi"><span>Активные объявления</span><b>'+active+'</b><em>на рынке</em></div><div class="screen-kpi"><span>Продано всего</span><b>'+s.deals.length+'</b><em>завершённых сделок</em></div><div class="screen-kpi"><span>Прибыль</span><b>'+money(s.deals.reduce((n,d)=>n+(Number(d.profit)||0),0))+'</b><em>за всё время</em></div></div>'+
+ (active?'<div class="listing-board">'+items.map(p=>'<article class="listing-item"><div class="listing-visual">'+phoneArt(p,false)+'</div><div class="listing-body"><div class="listing-title">'+esc(p.model)+'</div><div class="listing-price">'+money(p.listed_price||p.market||0)+'</div><div class="listing-state">'+esc(p.condition||'Б/у')+' · АКБ '+(p.battery||85)+'% · '+(p.defects&&p.defects.length?'есть дефекты':'без известных дефектов')+'</div><div class="listing-controls"><input class="field" type="number" min="1" id="price-'+p.id+'" value="'+(p.listed_price||p.market||1)+'" aria-label="Новая цена"><button class="btn" onclick="changePrice(\''+p.id+'\')">Сохранить</button></div><button class="btn secondary full" onclick="delist(\''+p.id+'\')">Снять с продажи</button></div></article>').join('')+'</div>':'<div class="empty-workspace"><strong>Витрина пока пустая</strong>Выстави смартфоны со склада, чтобы покупатели могли увидеть твои предложения.<button class="btn full" onclick="go(\'stock\')">Подготовить телефон</button></div>');
+}
+function replyChoices(m,p){if(!p)return ['Телефон уже продан, объявление неактуально.'];if(m.kind==='box')return [p.box?'Да, коробка есть и входит в комплект.':'Нет, коробки нет.'];if(m.kind==='battery')return ['Аккумулятор сейчас '+p.battery+'%.'];if(m.kind==='defects')return [p.defects&&p.defects.length?'Да, известные дефекты: '+p.defects.join(', ')+'.':'По имеющимся данным, известных дефектов нет.'];if(m.kind==='pickup')return ['Да, можно обсудить самовывоз.','Давайте согласуем другое время.'];return ['Могу уступить 3%.','Цена окончательная.'];}
+function renderChatScreen(){
+ const a=$('app');s.messages.forEach(m=>{m.read=true});save();const pending=s.messages.filter(m=>!m.answered).length;
+ a.innerHTML=screenHead('ОТДЕЛ ОБСЛУЖИВАНИЯ','Переписка с клиентами','Отвечай на вопросы о комплектации, состоянии, доставке и торге.',pending+' ждут ответа')+
+ '<div class="screen-kpis"><div class="screen-kpi"><span>Всего сообщений</span><b>'+s.messages.length+'</b><em>входящие обращения</em></div><div class="screen-kpi"><span>Нужен ответ</span><b>'+pending+'</b><em>неотвеченные</em></div><div class="screen-kpi"><span>Репутация</span><b>'+Number(s.rep||5).toFixed(2)+' ★</b><em>оценка магазина</em></div></div>'+
+ (s.messages.length?'<div class="chat-inbox">'+s.messages.slice().sort((x,y)=>(x.answered?1:0)-(y.answered?1:0)).map(m=>{const p=s.listings.find(x=>x.id===m.phoneId)||s.phones.find(x=>x.id===m.phoneId);return '<article class="chat-ticket"><div class="chat-avatar">'+esc((m.from||'П').slice(0,1))+'</div><div><div class="chat-ticket-head"><b>'+esc(m.from||'Покупатель')+'</b><span class="chat-time">'+esc(m.created||'')+'</span></div><div class="chat-topic">'+esc(m.model||'Вопрос по объявлению')+'</div><div class="chat-message">'+esc(m.text||'')+'</div>'+(m.answered?'<div class="notice">✓ Ответ отправлен: '+esc(m.reply||'')+'</div>':'<div class="chat-replies">'+replyChoices(m,p).map((r,i)=>'<button class="btn '+(i?'secondary':'')+'" onclick="answerById(\''+m.id+'\',\''+r.replace(/\\/g,'\\\\').replace(/'/g,"\\'")+'\')">'+esc(r)+'</button>').join('')+'</div>')+'</div></article>'}).join('')+'</div>':'<div class="empty-workspace"><strong>Новых обращений пока нет</strong>Когда покупатель заинтересуется твоим объявлением, переписка появится здесь.</div>');
+}
+function renderWorkshopScreen(){
+ const a=$('app'),queue=s.phones.filter(p=>p.status==='Ремонт'),stock=s.phones.filter(p=>p.status==='Склад');
+ a.innerHTML=screenHead('СЕРВИСНЫЙ ЦЕНТР','Мастерская','Диагностика, ремонт и подготовка устройств к повторной продаже.',queue.length+' в ремонте')+
+ '<div class="screen-kpis"><div class="screen-kpi"><span>В ремонте</span><b>'+queue.length+'</b><em>активные работы</em></div><div class="screen-kpi"><span>На складе</span><b>'+stock.length+'</b><em>доступны для проверки</em></div><div class="screen-kpi"><span>Уровень мастерской</span><b>'+(s.repair_upgrade||0)+'/2</b><em>скорость ремонта</em></div></div>'+
+ '<div class="workspace-grid"><div class="workspace-main"><div class="workspace-panel"><h3>Очередь ремонта</h3><p>Устройства ремонтируются автоматически по игровому времени. Чем выше уровень мастерской, тем быстрее работа.</p></div><div class="workshop-queue">'+(queue.map(p=>'<article class="workshop-job"><div class="workshop-job-head"><b>'+esc(p.model)+'</b><span class="job-status">В работе</span></div><p class="small">'+esc(p.repair_job&&p.repair_job.kind||'Ремонт')+' · осталось '+(p.repair_job?Math.max(0,p.repair_job.left).toFixed(1):'—')+' игровых ч.</p><div class="progress"><div style="width:'+(p.repair_job?Math.max(5,100-p.repair_job.left/7*100):5)+'%"></div></div></article>').join('')||'<div class="empty-workspace"><strong>Очередь свободна</strong>Проведи диагностику смартфона со склада, чтобы обнаружить неисправности.</div>')+'</div></div><aside class="workspace-side"><div class="workspace-panel"><h3>Улучшение мастерской</h3><div class="side-number">Уровень '+(s.repair_upgrade||0)+'/2</div><p>Каждый уровень сокращает время ремонта на 20%.</p><div class="side-number" style="font-size:18px;color:#6fe0b0">'+money([4000,10000][s.repair_upgrade]||0)+'</div><button class="btn full" '+((s.repair_upgrade||0)>=2?'disabled':'')+' onclick="buyUpgrade(\'repair\')">'+((s.repair_upgrade||0)>=2?'Максимальный уровень':'Улучшить мастерскую')+'</button></div><div class="workspace-panel"><h3>Устройства на проверке</h3><div class="side-number">'+stock.length+'</div><p>Смартфоны, которые можно диагностировать или отправить в ремонт.</p><button class="btn secondary full" onclick="go(\'stock\')">Перейти на склад</button></div></aside></div>';
+}
+function renderStaffScreen(){
+ const a=$('app'),st=s.staff||{repairers:0,buyers:0,sellers:0};
+ const roles=[['repairer','Ремонтники','Автоматически находят телефоны с подтверждёнными дефектами и ставят их в очередь ремонта.',st.repairers,'🛠'],['buyer','Автопокупатели','Ищут выгодные предложения и пополняют склад в пределах бюджета.',st.buyers,'⌕'],['seller','Продавцы','Публикуют подходящие телефоны со склада по рыночной цене с наценкой.',st.sellers,'↗']];
+ a.innerHTML=screenHead('КОМАНДА МАГАЗИНА','Сотрудники','Нанимай людей, чтобы автоматизировать рутину и быстрее развивать магазин.',(st.repairers+st.buyers+st.sellers)+' сотрудников')+
+ '<div class="screen-kpis"><div class="screen-kpi"><span>Ремонтники</span><b>'+st.repairers+'</b><em>авторемонт</em></div><div class="screen-kpi"><span>Покупатели</span><b>'+st.buyers+'</b><em>поиск сделок</em></div><div class="screen-kpi"><span>Продавцы</span><b>'+st.sellers+'</b><em>автопубликация</em></div></div>'+
+ '<div class="management-grid">'+roles.map(([id,title,desc,count,ico])=>'<article class="management-card"><div class="management-icon">'+ico+'</div><h3>'+title+' · '+count+'</h3><p>'+desc+'</p><div class="management-cost">'+money(staffCost(id))+'</div><button class="btn full" onclick="hireStaff(\''+id+'\')">Нанять сотрудника</button></article>').join('')+'</div>';
+}
+function renderBusinessScreen(){
+ const a=$('app'),profit=s.deals.reduce((n,d)=>n+(Number(d.profit)||0),0),revenue=s.deals.reduce((n,d)=>n+(Number(d.sale)||0),0),costs=s.transactions.filter(t=>t.amount<0).reduce((n,t)=>n+Math.abs(t.amount),0);
+ a.innerHTML=screenHead('ЦЕНТР УПРАВЛЕНИЯ','Развитие бизнеса','Улучшай магазин, следи за финансами и открывай новые возможности.', 'Уровень '+s.level)+
+ '<div class="screen-kpis"><div class="screen-kpi"><span>Выручка</span><b>'+money(revenue)+'</b><em>со всех продаж</em></div><div class="screen-kpi"><span>Прибыль сделок</span><b>'+money(profit)+'</b><em>чистый результат</em></div><div class="screen-kpi"><span>Расходы</span><b>'+money(costs)+'</b><em>по операциям</em></div></div>'+
+ '<div class="management-grid"><article class="management-card"><div class="management-icon">▤</div><h3>Витрина магазина · '+(s.shop_upgrade||0)+'/3</h3><p>Повышает шанс продажи объявлений на 15% за каждый уровень улучшения.</p><div class="management-cost">'+money([2500,7000,16000][s.shop_upgrade]||0)+'</div><button class="btn full" '+((s.shop_upgrade||0)>=3?'disabled':'')+' onclick="buyUpgrade(\'shop\')">'+((s.shop_upgrade||0)>=3?'Максимальный уровень':'Улучшить витрину')+'</button></article><article class="management-card"><div class="management-icon">🛠</div><h3>Мастерская · '+(s.repair_upgrade||0)+'/2</h3><p>Ускоряет ремонт смартфонов. Управление очередью находится в отдельном разделе.</p><div class="management-cost">'+money([4000,10000][s.repair_upgrade]||0)+'</div><button class="btn full" '+((s.repair_upgrade||0)>=2?'disabled':'')+' onclick="buyUpgrade(\'repair\')">'+((s.repair_upgrade||0)>=2?'Максимальный уровень':'Улучшить мастерскую')+'</button></article></div>'+
+ '<div class="workspace-panel" style="margin-top:14px"><h3>История финансов</h3><p>Последние операции магазина с указанием суммы и назначения.</p>'+(s.transactions.slice(0,15).map(t=>'<div class="side-row"><span>'+esc(t.kind)+'<br><span class="small">'+esc(t.note||'')+'</span></span><b style="color:'+(t.amount<0?'#ff929d':'#6fe0b0')+'">'+(t.amount>0?'+':'')+money(t.amount)+'</b></div>').join('')||'<div class="small" style="margin-top:12px">Операций пока нет.</div>')+'</div>'+
+ '<div class="row"><button class="btn secondary" onclick="go(\'staff\')">Управление командой</button><button class="btn secondary" onclick="go(\'workshop\')">Мастерская</button></div>';
+}
+const renderOldScreens=render;
+renderNav=function(){
+ const pages=[['home','⌂','Обзор'],['market','⌕','Рынок'],['stock','▣','Склад'],['listings','↗','Продажи'],['chat','✉','Чаты'],['workshop','⚒','Ремонт'],['staff','♙','Команда'],['business','▦','Бизнес'],['tasks','✓','Задачи']];
+ $('nav').innerHTML=pages.map(([k,i,t])=>'<button class="'+(tab===k?'active':'')+'" '+(tab===k?'aria-current="page"':'')+' onclick="go(\''+k+'\')"><span aria-hidden="true">'+i+'</span>'+t+(k==='chat'&&unreadChats()?'<span class="navbadge">'+unreadChats()+'</span>':'')+'</button>').join('');
+};
+render=function(){
+ $('balance').textContent=money(s.balance);$('level').textContent=s.level+' · '+s.xp+' XP';$('rep').textContent=Number(s.rep||5).toFixed(2)+' ★';$('clock').textContent=clock();
+ ensureDailyContracts();
+ if(tab==='home'){renderDashboard();if(!$('tradein-quick')){const node=document.createElement('section');node.id='tradein-quick';node.className='workspace-panel';node.innerHTML='<h3>Программа Trade-in</h3><p>Выкупай смартфоны у клиентов дешевле рынка. Устройство попадёт на склад с возможным скрытым дефектом.</p><button class="btn full" onclick="tradeIn()">Выкупить случайный смартфон</button>';const a=$('app'),footer=a&&a.querySelector('.dash-footer');if(footer)footer.before(node);else if(a)a.append(node)}}
+ else if(tab==='market')renderClassifieds();
+ else if(tab==='stock')renderStockScreen();
+ else if(tab==='listings')renderListingsScreen();
+ else if(tab==='chat')renderChatScreen();
+ else if(tab==='workshop')renderWorkshopScreen();
+ else if(tab==='staff')renderStaffScreen();
+ else if(tab==='business')renderBusinessScreen();
+ else if(tab==='tasks')renderTasks();
+ else renderOldScreens();
+ renderNav();
+};
 
 render();setInterval(()=>{if(s.speed>0){tick(.25*s.speed);if(Math.random()<.15)render();else{$('balance').textContent=money(s.balance);$('level').textContent=`${s.level} · ${s.xp} XP`;$('rep').textContent=s.rep.toFixed(2)+' ★';$('clock').textContent=clock()}}},1000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)render()});window.addEventListener('beforeunload',save);
 </script></body></html>
