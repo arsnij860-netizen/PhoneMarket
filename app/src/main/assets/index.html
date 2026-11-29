@@ -134,6 +134,65 @@ header{background:#fff;color:#202124;border-bottom:1px solid #e3e5e8;box-shadow:
 .device.realme{background:linear-gradient(135deg,#f1d989,#b59a4f);border-color:#b49a54}.device.realme .camera-island{left:auto;right:4px;top:5px;width:26px;height:34px;border-radius:7px;background:linear-gradient(145deg,#414039,#171914);border-color:#d8c27b}.device.realme .lens{width:9px;height:9px}.device.realme .l1{left:3px;top:3px}.device.realme .l2{right:3px;top:3px}.device.realme .l3{left:3px;bottom:3px}
 .device.nothing{background:linear-gradient(135deg,#f0f1f2,#bfc5cb);border-color:#9ba3aa}.device.nothing .camera-island{background:#dfe2e4;border:1px solid #a4abb1;box-shadow:none}.device.nothing .lens{background:radial-gradient(circle,#27323b 0 50%,#a6adb3 65%,#e9ecef 75%);border-color:#7c858d}.device.nothing .phone-logo{color:#6b747c}
 .device.generic{background:linear-gradient(135deg,#b8c4d0,#667789);border-color:#8492a0}
+
+/* PhoneMarket 2.2 — complete interaction and layout overhaul */
+:root{color-scheme:dark;--bg:#0b1018;--panel:#151e2b;--panel2:#1b2939;--text:#edf3fa;--muted:#91a1b5;--blue:#69a8ff;--green:#57d6a0;--red:#ff7583;--line:#2b3a4d}
+html,body{background:#0b1018;color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+body{padding-bottom:100px;background-image:radial-gradient(ellipse at 50% -20%,#1d3552 0,transparent 55%)}
+header{background:#0c1420f2;border-bottom:1px solid #29394c;box-shadow:0 10px 35px #0005;padding:14px 16px 12px}
+.brand{font-size:24px;letter-spacing:-1px;color:#f3f7fc}.brand span{color:#7db9ff!important;background:none!important;-webkit-text-fill-color:#7db9ff!important}
+.sub{color:#8294aa;font-size:10px;letter-spacing:1.6px}
+.topstats{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-top:13px}
+.stat{border:1px solid #29394d;background:linear-gradient(145deg,#172536,#111c29);border-radius:13px;padding:10px 12px;box-shadow:inset 0 1px #ffffff08}
+.stat small{font-size:10px;color:#8ea2b9;letter-spacing:.5px;text-transform:uppercase}.stat strong{font-size:17px;color:#f1f6fc}
+.wrap{max-width:980px;padding:18px 16px 28px}
+.pagehead{font-size:27px;font-weight:850;letter-spacing:-1px;color:#f4f7fb;margin:6px 0}
+.muted,.small{color:#9aaabe}
+.section{font-size:12px;letter-spacing:1.1px;text-transform:uppercase;color:#9eb2c9;font-weight:850;margin:25px 0 11px}
+.hero-game{border:1px solid #3c5a79;background:radial-gradient(ellipse at 90% 5%,#345d8b 0,transparent 38%),linear-gradient(135deg,#1b344c,#142337 70%);border-radius:23px;padding:22px;box-shadow:0 18px 45px #0005}
+.hero-game .hero-kicker{color:#9dcaff}.hero-game h2{color:#f5f8fc;font-size:29px}.hero-game p{color:#c0d0e0}.hero-progress{background:#0a1522aa;border:1px solid #ffffff18}.hero-progress-label{color:#a9bdd1}.hero-progress-label b{color:#f5f8fc}.hero-game .progress{background:#344a60}.hero-game .progress div{background:linear-gradient(90deg,#63c6ff,#72a2ff)}
+.hero-phone{background:linear-gradient(145deg,#a8d7ff,#3974a7 60%,#18304c);border-color:#b4dcff}
+.live-pill,.hero-rank{background:#0c1a29aa;border:1px solid #ffffff2b;color:#d9eaff}
+.hero-primary{background:linear-gradient(110deg,#83cfff,#7faaff);color:#091725;font-weight:850}.hero-secondary{background:#ffffff10!important;border:1px solid #ffffff35!important;color:#eaf3fc!important}
+.quick-title{color:#91a7bf;font-size:10px;letter-spacing:1.5px}
+.statcard,.card{background:linear-gradient(145deg,#172333,#121c29);border:1px solid #2a3a4d;border-radius:17px;box-shadow:0 9px 24px #0003}
+.statcard{padding:15px}.statcard small{color:#9aadc1}.statcard strong{color:#f2f7fc!important;font-size:22px}
+.card{padding:15px;margin:12px 0}
+.phoneicon{background:linear-gradient(145deg,#253b53,#142234);border:1px solid #3d5a77;color:#d6eaff;border-radius:13px}
+.phonehead h3{color:#f0f5fb;font-size:16px}.price{color:#65dfac;text-shadow:none}
+.tag{background:#1d3348;border:1px solid #34516b;color:#c5ddf3;border-radius:7px}.tag.bad{background:#482a35;border-color:#78404e;color:#ffc2cb}
+.btn{background:#68aaff;color:#081522;border:1px solid transparent;border-radius:12px;min-height:44px;padding:12px 15px;font-size:13px;font-weight:850;box-shadow:0 5px 15px #0002}
+.btn.secondary{background:#1c2b3d;color:#dbe9f8;border:1px solid #344a61}.btn.danger{background:#482832;color:#ffc7cf;border:1px solid #78404c}
+.btn:disabled{opacity:.42;box-shadow:none}.btn.full{margin-top:12px}
+.field{background:#0d1723;color:#edf4fb;border:1px solid #33475e;border-radius:12px;min-height:45px;padding:12px}
+.field::placeholder{color:#74869b}.field:focus-visible{border-color:#76b8ff;outline:2px solid #76b8ff55}
+.toolbar{gap:9px;margin:14px 0}
+.nav{left:10px;right:10px;bottom:calc(8px + env(safe-area-inset-bottom));border:1px solid #34465b;border-radius:20px;background:#101b29f5;box-shadow:0 14px 38px #0008;padding:7px;gap:4px;backdrop-filter:blur(20px)}
+.nav button{min-width:0;min-height:57px;border-radius:14px;color:#8ea2b8;font-size:10px;font-weight:750;padding:7px 3px}
+.nav button span{font-size:19px;margin-bottom:3px}.nav button.active{background:linear-gradient(145deg,#294b6b,#1d344c);color:#f1f7ff;box-shadow:inset 0 0 0 1px #5d8bb7}
+.nav .navbadge{border-color:#101b29}
+.event{border-color:#2a3b4e;color:#d4dfeb}
+.notice{background:#173a32;color:#a8f0d0;border:1px solid #28644e}.notice.err{background:#41242d;color:#ffc3cc;border:1px solid #71404b}
+.progress{background:#2b3b4e}.progress div{background:linear-gradient(90deg,#6ebaff,#67ddb0)}
+.chatline .avatar{background:#294663;color:#e4f2ff}.bubble{background:#1a293a;border-color:#34485d;color:#e7eef6}
+.modalbg{background:#000b;backdrop-filter:blur(5px)}.modal{background:#131f2e;color:#eef4fb;border:1px solid #35495f;border-radius:23px 23px 0 0;box-shadow:0 -20px 60px #0007}.modal .field{background:#0d1723}
+.product-card{background:#152231!important;border:1px solid #30445a!important;border-radius:18px!important;box-shadow:0 10px 25px #0003!important;overflow:hidden}
+.product-info{background:transparent!important;color:#edf3fa}.product-title{color:#f2f6fc!important}.product-meta{color:#96a9be!important}.product-price,.detail-price{color:#69dfad!important}
+.product-art,.detail-art{background:linear-gradient(145deg,#20364b,#122131)!important}
+.category-pills button{background:#18283a!important;color:#a9bdd0!important;border:1px solid #344b62!important;border-radius:99px!important;padding:9px 13px!important}
+.category-pills button.active{background:#d7eaff!important;color:#12243a!important;border-color:#d7eaff!important}
+.business-banner{background:linear-gradient(120deg,#1b344a,#172536)!important;border:1px solid #344d65!important;border-radius:17px!important;color:#eef5fc}
+.dash-wallet{background:radial-gradient(ellipse at 90% 0,#315a7d,transparent 48%),linear-gradient(130deg,#1c3c56,#14283c)!important;border:1px solid #416583!important;border-radius:22px!important}
+.dash-metric,.dash-actions button{background:linear-gradient(145deg,#18283a,#121e2c)!important;border:1px solid #2e4359!important;border-radius:16px!important;color:#eaf2fa!important}
+.dash-metric small,.dash-metric em,.dash-actions small{color:#94a9bf!important}.dash-metric b{color:#f1f7fd!important}
+.dash-task{background:#18283a!important;border:1px solid #344c64!important;border-radius:18px!important;color:#edf4fb!important}
+.dash-task p{color:#9eb1c5!important}.dash-speed button{background:#192a3d!important;color:#dbe8f5!important;border:1px solid #354b62!important;border-radius:10px!important}.dash-speed button.selected{background:#d9edff!important;color:#12253a!important}
+.dash-feed{background:#131f2d!important;border:1px solid #2c4055!important;border-radius:16px!important;padding:10px 14px}
+.dash-footer{color:#71869c!important}
+.empty,.market-empty{color:#95a9bf!important}
+@media(min-width:680px){.topstats{grid-template-columns:repeat(4,minmax(0,1fr))}.wrap{padding:24px 22px 40px}.nav{left:50%;right:auto;transform:translateX(-50%);width:min(720px,calc(100% - 32px))}.nav button{font-size:11px}}
+@media(max-width:420px){.wrap{padding:13px 11px 26px}.hero-game{padding:16px;border-radius:19px}.hero-game h2{font-size:24px}.card{padding:12px}.nav{left:5px;right:5px;gap:1px}.nav button{font-size:9px}.nav button span{font-size:17px}.pagehead{font-size:24px}}
+
 </style><style>/* PhoneMarket 3.0 — complete visual overhaul */
 :root{color-scheme:dark;--bg:#0b0e12;--panel:#151a20;--panel2:#1d242c;--text:#f4f6f7;--muted:#9ba6ad;--blue:#b7f36b;--green:#b7f36b;--red:#ff7777;--line:#2a333b}
 html,body{background:#0b0e12!important;color:#f4f6f7!important;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif!important}body{padding-bottom:104px;background-image:radial-gradient(ellipse at 10% 0%,#283b242b,transparent 35%)!important}
@@ -251,6 +310,52 @@ function renderDashboard(){
 renderNav=function(){const pagesNew=[['home','⌂','Обзор'],['market','⌕','Рынок'],['chat','✉','Чаты'],['stock','▣','Склад'],['listings','↗','Продажи'],['more','⚙','Бизнес']];$('nav').innerHTML=pagesNew.map(([k,i,t])=>'<button class="'+(tab===k?'active':'')+'" '+(tab===k?'aria-current="page"':'')+' onclick="go(\''+k+'\')"><span aria-hidden="true">'+i+'</span>'+t+(k==='chat'&&unreadChats()?'<span class="navbadge">'+unreadChats()+'</span>':'')+'</button>').join('');};
 const renderBeforeNewDesign=render;
 render=function(){renderBeforeNewDesign();if(tab==='home')renderDashboard();renderNav();};
+
+
+/* Daily contracts and trade-in gameplay — additive save-compatible layer */
+function ensureDailyContracts(){
+ const dayNo=Math.floor((Number(s.world_time)||0)/24);
+ if(!Array.isArray(s.contracts)||s.contractDay!==dayNo){
+  const pool=[
+   {type:'diagnose',title:'Контроль качества',desc:'Проведи диагностику одного смартфона.',goal:1,reward:650},
+   {type:'publish',title:'Новая витрина',desc:'Опубликуй объявление о продаже.',goal:1,reward:800},
+   {type:'buy',title:'Пополнение склада',desc:'Купи смартфон на рынке.',goal:1,reward:700},
+   {type:'sale',title:'План продаж',desc:'Продай один смартфон.',goal:1,reward:1400}
+  ];
+  const offset=dayNo%pool.length;
+  s.contracts=[pool[offset],pool[(offset+1)%pool.length],pool[(offset+2)%pool.length]].map((x,i)=>({...x,id:dayNo+'-'+i,progress:0,claimed:false}));
+  s.contractDay=dayNo;
+ }
+}
+function bumpContract(type,amount=1){ensureDailyContracts();for(const c of s.contracts)if(c.type===type&&!c.claimed)c.progress=Math.min(c.goal,c.progress+amount)}
+function renderTasks(){
+ const a=$('app');ensureDailyContracts();
+ a.innerHTML='<div class="pagehead">Задачи и контракты</div><div class="muted">Каждый игровой день появляются новые поручения. Выполняй их в обычном процессе игры и забирай награды.</div><div class="business-banner" style="padding:15px;margin:16px 0"><b>Дневной контрактный отдел</b><div class="small" style="margin-top:5px">День '+(Math.floor((Number(s.world_time)||0)/24)+1)+' · обновление через '+Math.max(0,24-(Number(s.world_time)||0)%24).toFixed(1)+' игровых ч.</div></div>'+s.contracts.map(c=>{let done=c.progress>=c.goal;return '<div class="card contract-card"><div class="row" style="align-items:flex-start"><div style="flex:1"><span class="tag">'+(done?'Выполнено': 'Активно')+'</span><h3 style="margin:10px 0 5px">'+esc(c.title)+'</h3><div class="muted">'+esc(c.desc)+'</div></div><div class="contract-reward">'+money(c.reward)+'</div></div><div class="progress"><div style="width:'+(100*c.progress/c.goal)+'%"></div></div><div class="row" style="margin-top:10px"><span class="small">'+c.progress+' / '+c.goal+'</span><button class="btn '+(done?'':'secondary')+'" '+(!done||c.claimed?'disabled':'')+' onclick="claimContract(\''+c.id+'\')">'+(c.claimed?'Награда получена':done?'Забрать награду':'В процессе')+'</button></div></div>'}).join('')+'<div class="section">Как заработать больше</div><div class="card"><b>Прибыль зависит от решений</b><p class="muted">Покупай ниже рыночной стоимости, проверяй скрытые дефекты, ремонтируй только выгодные устройства и не завышай цену объявления.</p><button class="btn secondary full" onclick="go(\'market\')">Открыть рынок</button></div>';
+}
+function claimContract(cid){ensureDailyContracts();const c=s.contracts.find(x=>x.id===cid);if(!c||c.claimed||c.progress<c.goal)return;c.claimed=true;s.balance+=c.reward;tx('Награда за контракт',c.reward,c.title);xp(10);event('Контракт выполнен: '+c.title+'. Награда '+money(c.reward)+'.');save();render();msg('Награда получена: '+money(c.reward))}
+function tradeIn(){
+ const p=marketItem(),price=Math.max(500,Math.round((Number(p.market)||p.price||5000)*.78));
+ if(s.balance<price)return msg('Не хватает денег на выкуп по программе Trade-in: '+money(price)+'.',true);
+ if(s.phones.length+s.orders.length>=25)return msg('Склад заполнен. Продай часть устройств.',true);
+ s.balance-=price;p.price=price;p.cost=price;p.status='Склад';p.condition='Хорошее';p.battery=pick([76,82,87,91]);p.defects=[];p.hidden_defect=pick(['Изношенный аккумулятор','Проблема с зарядкой','Не работает камера']);p.tradeIn=true;
+ s.phones.push(p);tx('Trade-in',-price,p.model+' · выкуп у клиента');event('Выкуплен смартфон по Trade-in: '+p.model+' за '+money(price)+'. Проведи диагностику перед продажей.');save();render();msg('Смартфон принят по Trade-in. Он добавлен на склад — проверь его перед продажей.')
+}
+const buyBeforeContracts=buy;
+buy=function(pid,delivery){const before=(s.orders||[]).length;buyBeforeContracts(pid,delivery);if((s.orders||[]).length>before){bumpContract('buy');save()}};
+const diagnoseBeforeContracts=diagnose;
+diagnose=function(pid){const before=(s.transactions||[]).length;diagnoseBeforeContracts(pid);if((s.transactions||[]).length>before){bumpContract('diagnose');save()}};
+const publishBeforeContracts=publish;
+publish=function(pid,price){const before=(s.listings||[]).length;publishBeforeContracts(pid,price);if((s.listings||[]).length>before){bumpContract('publish');save()}};
+const tickBeforeContracts=tick;
+tick=function(hours){const before=(s.deals||[]).length;tickBeforeContracts(hours);const sold=(s.deals||[]).length-before;if(sold>0){bumpContract('sale',sold);save()}};
+const renderBeforeContracts=render;
+renderNav=function(){
+ const pages=[['home','⌂','Главная'],['market','⌕','Рынок'],['stock','▣','Склад'],['listings','↗','Продажи'],['chat','✉','Чаты'],['tasks','✓','Задачи'],['more','⚙','Бизнес']];
+ $('nav').innerHTML=pages.map(([k,i,t])=>'<button class="'+(tab===k?'active':'')+'" '+(tab===k?'aria-current="page"':'')+' onclick="go(\''+k+'\')"><span aria-hidden="true">'+i+'</span>'+t+(k==='chat'&&unreadChats()?'<span class="navbadge">'+unreadChats()+'</span>':'')+'</button>').join('');
+};
+render=function(){ensureDailyContracts();renderBeforeContracts();if(tab==='tasks')renderTasks();renderNav();};
+const dashboardBeforeTradeIn=renderDashboard;
+renderDashboard=function(){dashboardBeforeTradeIn();const a=$('app');if(a&&!$('tradein-quick')){const node=document.createElement('section');node.id='tradein-quick';node.className='card';node.innerHTML='<div class="phonehead"><div class="phoneicon">↔</div><div style="flex:1"><h3>Программа Trade-in</h3><div class="muted">Выкупай смартфоны у клиентов дешевле рынка. Устройство попадёт на склад с возможным скрытым дефектом.</div></div></div><button class="btn full" onclick="tradeIn()">Выкупить случайный смартфон</button>';const footer=a.querySelector('.dash-footer');if(footer)footer.before(node);else a.append(node)}};
 
 render();setInterval(()=>{if(s.speed>0){tick(.25*s.speed);if(Math.random()<.15)render();else{$('balance').textContent=money(s.balance);$('level').textContent=`${s.level} · ${s.xp} XP`;$('rep').textContent=s.rep.toFixed(2)+' ★';$('clock').textContent=clock()}}},1000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)render()});window.addEventListener('beforeunload',save);
 </script></body></html>
