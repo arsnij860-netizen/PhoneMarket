@@ -188,7 +188,7 @@ header{background:#0c1420f2;border-bottom:1px solid #29394c;box-shadow:0 10px 35
 .dash-task{background:#18283a!important;border:1px solid #344c64!important;border-radius:18px!important;color:#edf4fb!important}
 .dash-task p{color:#9eb1c5!important}.dash-speed button{background:#192a3d!important;color:#dbe8f5!important;border:1px solid #354b62!important;border-radius:10px!important}.dash-speed button.selected{background:#d9edff!important;color:#12253a!important}
 .dash-feed{background:#131f2d!important;border:1px solid #2c4055!important;border-radius:16px!important;padding:10px 14px}
-.dash-footer{color:#71869c!important}
+.dash-footer{color:#71869c!important}.contract-reward{font-size:15px;font-weight:900;color:#6be0ad;white-space:nowrap}.contract-card .progress{margin-top:14px;height:8px}.contract-card .row .btn{min-width:135px}
 .empty,.market-empty{color:#95a9bf!important}
 @media(min-width:680px){.topstats{grid-template-columns:repeat(4,minmax(0,1fr))}.wrap{padding:24px 22px 40px}.nav{left:50%;right:auto;transform:translateX(-50%);width:min(720px,calc(100% - 32px))}.nav button{font-size:11px}}
 @media(max-width:420px){.wrap{padding:13px 11px 26px}.hero-game{padding:16px;border-radius:19px}.hero-game h2{font-size:24px}.card{padding:12px}.nav{left:5px;right:5px;gap:1px}.nav button{font-size:9px}.nav button span{font-size:17px}.pagehead{font-size:24px}}
@@ -341,13 +341,13 @@ function tradeIn(){
  s.phones.push(p);tx('Trade-in',-price,p.model+' · выкуп у клиента');event('Выкуплен смартфон по Trade-in: '+p.model+' за '+money(price)+'. Проведи диагностику перед продажей.');save();render();msg('Смартфон принят по Trade-in. Он добавлен на склад — проверь его перед продажей.')
 }
 const buyBeforeContracts=buy;
-buy=function(pid,delivery){const before=(s.orders||[]).length;buyBeforeContracts(pid,delivery);if((s.orders||[]).length>before){bumpContract('buy');save()}};
+buy=function(pid,delivery){const before=(s.orders||[]).length;buyBeforeContracts(pid,delivery);if((s.orders||[]).length>before){bumpContract('buy');save();render()}};
 const diagnoseBeforeContracts=diagnose;
-diagnose=function(pid){const before=(s.transactions||[]).length;diagnoseBeforeContracts(pid);if((s.transactions||[]).length>before){bumpContract('diagnose');save()}};
+diagnose=function(pid){const before=(s.transactions||[]).length;diagnoseBeforeContracts(pid);if((s.transactions||[]).length>before){bumpContract('diagnose');save();render()}};
 const publishBeforeContracts=publish;
-publish=function(pid,price){const before=(s.listings||[]).length;publishBeforeContracts(pid,price);if((s.listings||[]).length>before){bumpContract('publish');save()}};
+publish=function(pid,price){const before=(s.listings||[]).length;publishBeforeContracts(pid,price);if((s.listings||[]).length>before){bumpContract('publish');save();render()}};
 const tickBeforeContracts=tick;
-tick=function(hours){const before=(s.deals||[]).length;tickBeforeContracts(hours);const sold=(s.deals||[]).length-before;if(sold>0){bumpContract('sale',sold);save()}};
+tick=function(hours){const before=(s.deals||[]).length;tickBeforeContracts(hours);const sold=(s.deals||[]).length-before;if(sold>0){bumpContract('sale',sold);save();if(tab==='tasks')render()}};
 const renderBeforeContracts=render;
 renderNav=function(){
  const pages=[['home','⌂','Главная'],['market','⌕','Рынок'],['stock','▣','Склад'],['listings','↗','Продажи'],['chat','✉','Чаты'],['tasks','✓','Задачи'],['more','⚙','Бизнес']];
