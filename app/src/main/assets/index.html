@@ -525,6 +525,37 @@ html[data-ui-theme="white-gold"] .business-banner{
  html[data-ui-theme="white-gold"] .event{margin:8px 0!important}
 }
 
+
+/* Two product columns on phones: market + car marketplace */
+.market-grid,
+.car-grid{
+ display:grid!important;
+ grid-template-columns:repeat(2,minmax(0,1fr))!important;
+ align-items:stretch!important;
+ gap:10px!important;
+ width:100%!important;
+ min-width:0!important;
+}
+.market-grid>.product-card,
+.car-grid>.car-card{
+ min-width:0!important;
+ max-width:100%!important;
+ width:100%!important;
+ box-sizing:border-box!important;
+}
+.market-grid .product-art{height:clamp(88px,25vw,148px)}
+.market-grid .product-info,
+.car-grid .car-info{min-width:0!important;overflow-wrap:anywhere}
+.market-grid .product-title,
+.car-grid .car-info h3{overflow-wrap:anywhere;line-height:1.25}
+@media(max-width:370px){
+ .market-grid,.car-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:7px!important}
+ .market-grid .product-info,.car-grid .car-info{padding:8px!important}
+ .market-grid .product-art{height:94px!important}
+ .market-grid .product-title,.car-grid .car-info h3{font-size:12px!important}
+ .market-grid .product-price,.car-grid .car-price{font-size:15px!important}
+}
+
 </style></head><body>
 <header><div class="brand">📱 PhoneMarket <span>Tycoon</span></div><div class="sub">СИМУЛЯТОР ТЕЛЕФОННОГО БИЗНЕСА</div><div class="topstats"><div class="stat"><small>Баланс</small><strong id="balance">1 000 ₽</strong></div><div class="stat"><small>Уровень</small><strong id="level">1 · 0 XP</strong></div><div class="stat"><small>Репутация</small><strong id="rep">5.00 ★</strong></div><div class="stat"><small>Игровое время</small><strong id="clock">День 1, 00:00</strong></div></div></header>
 <main class="wrap" id="app"></main><nav class="nav" id="nav"></nav><div id="modalroot"></div><div id="toastroot" class="toast-stack" aria-live="polite"></div>
