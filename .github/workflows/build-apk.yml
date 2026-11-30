@@ -5,6 +5,7 @@ on:
   push:
     branches:
       - fix/phone-diagnostics
+      - update/2.0-cars
 
 permissions:
   contents: read
