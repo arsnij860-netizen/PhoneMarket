@@ -134,6 +134,130 @@ header{background:#fff;color:#202124;border-bottom:1px solid #e3e5e8;box-shadow:
 .device.realme{background:linear-gradient(135deg,#f1d989,#b59a4f);border-color:#b49a54}.device.realme .camera-island{left:auto;right:4px;top:5px;width:26px;height:34px;border-radius:7px;background:linear-gradient(145deg,#414039,#171914);border-color:#d8c27b}.device.realme .lens{width:9px;height:9px}.device.realme .l1{left:3px;top:3px}.device.realme .l2{right:3px;top:3px}.device.realme .l3{left:3px;bottom:3px}
 .device.nothing{background:linear-gradient(135deg,#f0f1f2,#bfc5cb);border-color:#9ba3aa}.device.nothing .camera-island{background:#dfe2e4;border:1px solid #a4abb1;box-shadow:none}.device.nothing .lens{background:radial-gradient(circle,#27323b 0 50%,#a6adb3 65%,#e9ecef 75%);border-color:#7c858d}.device.nothing .phone-logo{color:#6b747c}
 .device.generic{background:linear-gradient(135deg,#b8c4d0,#667789);border-color:#8492a0}
+
+/* White-gold theme completeness + mobile layout fixes */
+html[data-ui-theme="white-gold"]{
+ color-scheme:light!important;
+ --bg:#f5f2e9;--panel:#fffdf8;--panel2:#f8f3e7;--text:#25231f;
+ --muted:#777064;--blue:#b88b2d;--green:#9a761d;--red:#b54747;--line:#e4d8bd;
+}
+html[data-ui-theme="white-gold"] body{
+ background:linear-gradient(150deg,#faf8f1 0%,#f0eadc 100%)!important;
+ color:#25231f!important;
+ padding-bottom:calc(104px + env(safe-area-inset-bottom))!important;
+}
+html[data-ui-theme="white-gold"] header .stat,
+html[data-ui-theme="white-gold"] header .stat small,
+html[data-ui-theme="white-gold"] header .stat strong{
+ background:#fffdf8!important;color:#25231f!important;border-color:#e6dcc3!important;
+}
+html[data-ui-theme="white-gold"] #app,
+html[data-ui-theme="white-gold"] #app *:not(button):not(input):not(select):not(textarea):not(svg):not(path){
+ color:inherit;
+}
+html[data-ui-theme="white-gold"] #app{color:#25231f!important}
+html[data-ui-theme="white-gold"] #app .muted,
+html[data-ui-theme="white-gold"] #app .small,
+html[data-ui-theme="white-gold"] #app .sub,
+html[data-ui-theme="white-gold"] #app .phone-meta,
+html[data-ui-theme="white-gold"] #app [class*="muted"]{color:#777064!important}
+html[data-ui-theme="white-gold"] #app .price,
+html[data-ui-theme="white-gold"] #app [class*="price"],
+html[data-ui-theme="white-gold"] #app [class*="balance"],
+html[data-ui-theme="white-gold"] #app [class*="eyebrow"],
+html[data-ui-theme="white-gold"] #app [class*="level"]{color:#9a741b!important}
+html[data-ui-theme="white-gold"] #app .hero,
+html[data-ui-theme="white-gold"] #app .hero-game,
+html[data-ui-theme="white-gold"] #app .earn-panel,
+html[data-ui-theme="white-gold"] #app .service-card,
+html[data-ui-theme="white-gold"] #app .car-tier-banner,
+html[data-ui-theme="white-gold"] #app .garage-summary,
+html[data-ui-theme="white-gold"] #app .garage-empty,
+html[data-ui-theme="white-gold"] #app .car-repair-job,
+html[data-ui-theme="white-gold"] #app [class*="panel"],
+html[data-ui-theme="white-gold"] #app [class*="banner"],
+html[data-ui-theme="white-gold"] #app [class*="summary"],
+html[data-ui-theme="white-gold"] #app [class*="filter"],
+html[data-ui-theme="white-gold"] #app [class*="dashboard"],
+html[data-ui-theme="white-gold"] #app [class*="market"],
+html[data-ui-theme="white-gold"] #app [class*="business"],
+html[data-ui-theme="white-gold"] #app [class*="service"],
+html[data-ui-theme="white-gold"] #app [class*="garage"],
+html[data-ui-theme="white-gold"] #app [class*="repair"],
+html[data-ui-theme="white-gold"] #app [class*="staff"],
+html[data-ui-theme="white-gold"] #app [class*="finance"],
+html[data-ui-theme="white-gold"] #app [class*="promo"],
+html[data-ui-theme="white-gold"] #app [class*="task"],
+html[data-ui-theme="white-gold"] #app [class*="tier"],
+html[data-ui-theme="white-gold"] #app [class*="earn"]{
+ background:#fffdf8!important;color:#25231f!important;border-color:#e6dcc3!important;
+ box-shadow:0 4px 16px #8a74321a!important;
+}
+html[data-ui-theme="white-gold"] #app .hero,
+html[data-ui-theme="white-gold"] #app .hero-game{
+ background:linear-gradient(145deg,#fffefa,#f6efdf)!important;border:1px solid #e3d3ad!important;
+}
+html[data-ui-theme="white-gold"] #app .hero p,
+html[data-ui-theme="white-gold"] #app .hero-game p{color:#716957!important}
+html[data-ui-theme="white-gold"] #app .phoneicon,
+html[data-ui-theme="white-gold"] #app .car-visual{
+ background:linear-gradient(145deg,#f5f0e5,#e9dfca)!important;color:#6d5726!important;border:1px solid #e0d2b4!important;
+}
+html[data-ui-theme="white-gold"] #app .tag,
+html[data-ui-theme="white-gold"] #app .chip,
+html[data-ui-theme="white-gold"] #app .car-screen-tab{
+ background:#f5edda!important;color:#715b2d!important;border-color:#e5d6b5!important;
+}
+html[data-ui-theme="white-gold"] #app .tag.bad{background:#fff0ed!important;color:#a33d36!important;border-color:#edc8c0!important}
+html[data-ui-theme="white-gold"] #app .progress{background:#e8dfce!important}
+html[data-ui-theme="white-gold"] #app .progress div{background:linear-gradient(90deg,#c59b3b,#e0bd69)!important}
+html[data-ui-theme="white-gold"] #app .notice{background:#edf5e9!important;color:#356443!important}
+html[data-ui-theme="white-gold"] #app .notice.err{background:#fff0ed!important;color:#a33d36!important}
+html[data-ui-theme="white-gold"] #app .field,
+html[data-ui-theme="white-gold"] #app input,
+html[data-ui-theme="white-gold"] #app textarea,
+html[data-ui-theme="white-gold"] #app select{
+ background:#fff!important;color:#25231f!important;border-color:#d9cfb8!important;
+}
+html[data-ui-theme="white-gold"] #app .btn:not(.secondary):not(.danger){
+ background:#c59b3b!important;color:#fff!important;border:1px solid #b58b31!important;
+}
+html[data-ui-theme="white-gold"] #app .btn.secondary{
+ background:#fff!important;color:#82641e!important;border:1px solid #d8c69f!important;
+}
+html[data-ui-theme="white-gold"] #app .btn.danger{background:#fff0ee!important;color:#a52e3c!important;border-color:#e8c1bd!important}
+html[data-ui-theme="white-gold"] .nav{
+ background:#fffdf7!important;border:1px solid #e6dcc3!important;
+ box-shadow:0 -4px 18px #9a7b3218!important;
+ padding-bottom:calc(8px + env(safe-area-inset-bottom))!important;
+}
+html[data-ui-theme="white-gold"] .nav button{color:#6b6251!important}
+html[data-ui-theme="white-gold"] .nav button.active{background:#f4ead1!important;color:#6d5010!important}
+html[data-ui-theme="white-gold"] .modal{background:#fffdf8!important;color:#25231f!important;border-color:#e6dcc3!important}
+html[data-ui-theme="white-gold"] .modal h2{color:#25231f!important}
+html[data-ui-theme="white-gold"] .modal p{color:#777064!important}
+@media(max-width:520px){
+ .wrap{padding:12px 12px 32px!important}
+ .topstats{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:7px!important}
+ .stat{min-width:0;padding:9px!important}
+ .stat strong{font-size:clamp(13px,3.8vw,17px)!important;overflow-wrap:anywhere}
+ .market-grid{grid-template-columns:minmax(0,1fr)!important}
+ .market-grid .phonehead{display:flex!important}
+ .market-grid .phoneicon{width:58px!important;height:70px!important;flex:0 0 58px!important;margin:0!important;font-size:25px!important}
+ .row{align-items:stretch}
+ .row>*{min-width:0}
+ .toolbar{flex-wrap:wrap}
+ .toolbar>*{min-width:0!important;width:100%}
+ .nav button{min-width:0!important;flex:1 1 0!important;padding-left:2px!important;padding-right:2px!important}
+}
+@media(max-width:360px){
+ .brand{font-size:17px!important}
+ .pagehead{font-size:21px!important}
+ .grid{gap:7px!important}
+ .statcard,.card{padding:10px!important}
+ .nav button{font-size:8px!important}
+}
+
 </style><style>/* PhoneMarket 3.0 — complete visual overhaul */
 :root{color-scheme:dark;--bg:#0b0e12;--panel:#151a20;--panel2:#1d242c;--text:#f4f6f7;--muted:#9ba6ad;--blue:#b7f36b;--green:#b7f36b;--red:#ff7777;--line:#2a333b}
 html,body{background:#0b0e12!important;color:#f4f6f7!important;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif!important}body{padding-bottom:104px;background-image:radial-gradient(ellipse at 10% 0%,#283b242b,transparent 35%)!important}
