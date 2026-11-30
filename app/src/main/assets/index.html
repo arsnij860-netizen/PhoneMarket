@@ -412,6 +412,119 @@ html[data-ui-theme="white-gold"] .progress div{background:#c59b3b!important}
 @media(max-width:420px){.market-grid{gap:8px}.product-art{height:118px}.product-info{padding:10px}.product-title{font-size:13px}.product-meta{font-size:10px}.market-summary{font-size:10px;flex-wrap:wrap}}
 #app>.card:last-child{margin-bottom:14px}
 #app>.pagehead{margin-top:5px}
+
+/* FINAL THEME OVERRIDES — must remain after PhoneMarket 3.0 styles */
+html[data-ui-theme="white-gold"]{
+ color-scheme:light!important;
+ --bg:#f5f1e7!important;--panel:#fffdf8!important;--panel2:#f7f0e2!important;
+ --text:#29251e!important;--muted:#777064!important;--blue:#c49a38!important;
+ --green:#8b741e!important;--line:#e4d8bd!important;
+}
+html[data-ui-theme="white-gold"] body,
+html[data-ui-theme="white-gold"] #app{
+ background:#f5f1e7!important;color:#29251e!important;
+}
+html[data-ui-theme="white-gold"] .event{
+ display:block!important;position:relative!important;z-index:0!important;
+ background:#fffdf8!important;color:#655d50!important;
+ border:1px solid #e6dcc3!important;border-radius:12px!important;
+ padding:12px 14px!important;margin:8px 0!important;
+ box-shadow:0 2px 8px #8a743210!important;
+ overflow-wrap:anywhere!important;line-height:1.5!important;
+}
+html[data-ui-theme="white-gold"] .market-summary{
+ background:transparent!important;color:#756c5d!important;
+ border:0!important;box-shadow:none!important;
+ display:flex!important;flex-wrap:wrap!important;gap:6px 12px!important;
+ margin:14px 0!important;padding:0!important;
+}
+html[data-ui-theme="white-gold"] .market-grid{
+ display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;
+ gap:12px!important;background:transparent!important;
+ border:0!important;box-shadow:none!important;padding:0!important;
+ align-items:stretch!important;position:relative!important;z-index:0!important;
+}
+html[data-ui-theme="white-gold"] .product-card{
+ display:flex!important;flex-direction:column!important;min-width:0!important;
+ margin:0!important;padding:0!important;overflow:hidden!important;
+ background:#fffdf8!important;color:#29251e!important;
+ border:1px solid #e6dcc3!important;border-radius:16px!important;
+ box-shadow:0 4px 14px #8a74321a!important;
+}
+html[data-ui-theme="white-gold"] .product-art,
+html[data-ui-theme="white-gold"] .product-art.samsung-art,
+html[data-ui-theme="white-gold"] .product-art.honor-art,
+html[data-ui-theme="white-gold"] .product-art.xiaomi-art,
+html[data-ui-theme="white-gold"] .product-art.apple-art,
+html[data-ui-theme="white-gold"] .product-art.pixel-art,
+html[data-ui-theme="white-gold"] .product-art.oneplus-art,
+html[data-ui-theme="white-gold"] .product-art.realme-art,
+html[data-ui-theme="white-gold"] .product-art.generic-art,
+html[data-ui-theme="white-gold"] .detail-art{
+ background:linear-gradient(145deg,#f7f1e5,#eae0cd)!important;
+ color:#5d523d!important;border:0!important;
+}
+html[data-ui-theme="white-gold"] .product-art:before,
+html[data-ui-theme="white-gold"] .product-art:after{
+ border-color:#b7a98c!important;opacity:.8!important;
+}
+html[data-ui-theme="white-gold"] .product-title{
+ color:#29251e!important;background:transparent!important;
+ font-weight:800!important;
+}
+html[data-ui-theme="white-gold"] .product-price,
+html[data-ui-theme="white-gold"] .detail-price{
+ color:#9a741b!important;background:transparent!important;
+}
+html[data-ui-theme="white-gold"] .product-meta,
+html[data-ui-theme="white-gold"] .detail-spec small{
+ color:#777064!important;background:transparent!important;
+}
+html[data-ui-theme="white-gold"] .product-info{
+ flex:1 1 auto!important;background:#fffdf8!important;color:#29251e!important;
+ padding:11px!important;
+}
+html[data-ui-theme="white-gold"] .product-tags .tag{
+ background:#f5edda!important;color:#715b2d!important;
+ border:1px solid #e5d6b5!important;
+}
+html[data-ui-theme="white-gold"] .product-badge{
+ background:#fffdf8!important;color:#514733!important;border:1px solid #e2d5ba!important;
+}
+html[data-ui-theme="white-gold"] .product-fav{
+ background:#fffdf8!important;color:#82641e!important;border:1px solid #e2d5ba!important;
+}
+html[data-ui-theme="white-gold"] .category-pills{
+ background:transparent!important;box-shadow:none!important;
+}
+html[data-ui-theme="white-gold"] .category-pills button{
+ background:#fffdf8!important;color:#65583d!important;border-color:#e2d5ba!important;
+}
+html[data-ui-theme="white-gold"] .category-pills button.active{
+ background:#f4e8c9!important;color:#765610!important;border-color:#c49b38!important;
+}
+html[data-ui-theme="white-gold"] .detail-spec{
+ background:#f8f3e9!important;color:#29251e!important;border-color:#e6dcc3!important;
+}
+html[data-ui-theme="white-gold"] .detail-spec b{color:#29251e!important}
+html[data-ui-theme="white-gold"] .market-empty{
+ background:#fffdf8!important;color:#777064!important;border-color:#e6dcc3!important;
+}
+html[data-ui-theme="white-gold"] .business-banner{
+ background:linear-gradient(120deg,#f8efd8,#fffdf8)!important;
+ color:#29251e!important;border-color:#e6d6ad!important;
+}
+@media(max-width:640px){
+ html[data-ui-theme="white-gold"] .market-grid{
+  grid-template-columns:minmax(0,1fr)!important;gap:12px!important;
+ }
+ html[data-ui-theme="white-gold"] .product-art{height:148px!important}
+ html[data-ui-theme="white-gold"] .product-info{padding:12px!important}
+ html[data-ui-theme="white-gold"] .product-title{min-height:0!important;font-size:14px!important}
+ html[data-ui-theme="white-gold"] .product-price{font-size:19px!important}
+ html[data-ui-theme="white-gold"] .event{margin:8px 0!important}
+}
+
 </style></head><body>
 <header><div class="brand">📱 PhoneMarket <span>Tycoon</span></div><div class="sub">СИМУЛЯТОР ТЕЛЕФОННОГО БИЗНЕСА</div><div class="topstats"><div class="stat"><small>Баланс</small><strong id="balance">1 000 ₽</strong></div><div class="stat"><small>Уровень</small><strong id="level">1 · 0 XP</strong></div><div class="stat"><small>Репутация</small><strong id="rep">5.00 ★</strong></div><div class="stat"><small>Игровое время</small><strong id="clock">День 1, 00:00</strong></div></div></header>
 <main class="wrap" id="app"></main><nav class="nav" id="nav"></nav><div id="modalroot"></div><div id="toastroot" class="toast-stack" aria-live="polite"></div>
