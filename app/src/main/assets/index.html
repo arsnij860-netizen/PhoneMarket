@@ -556,6 +556,31 @@ html[data-ui-theme="white-gold"] .business-banner{
  .market-grid .product-price,.car-grid .car-price{font-size:15px!important}
 }
 
+
+/* Explicitly theme the Home screen recent-events feed */
+html[data-ui-theme="white-gold"] #app .section{
+ color:#76613a!important;
+}
+html[data-ui-theme="white-gold"] #app .event,
+html[data-ui-theme="white-gold"] #app div.event{
+ display:block!important;
+ background:#fffdf8!important;
+ background-image:none!important;
+ color:#655d50!important;
+ border:1px solid #e6dcc3!important;
+ border-radius:12px!important;
+ border-bottom:1px solid #e6dcc3!important;
+ padding:11px 13px!important;
+ margin:8px 0!important;
+ box-shadow:0 2px 9px rgba(122,95,39,.09)!important;
+ opacity:1!important;
+ text-shadow:none!important;
+}
+html[data-ui-theme="white-gold"] #app .event::before,
+html[data-ui-theme="white-gold"] #app .event::after{
+ color:#b58b31!important;
+}
+
 </style></head><body>
 <header><div class="brand">📱 PhoneMarket <span>Tycoon</span></div><div class="sub">СИМУЛЯТОР ТЕЛЕФОННОГО БИЗНЕСА</div><div class="topstats"><div class="stat"><small>Баланс</small><strong id="balance">1 000 ₽</strong></div><div class="stat"><small>Уровень</small><strong id="level">1 · 0 XP</strong></div><div class="stat"><small>Репутация</small><strong id="rep">5.00 ★</strong></div><div class="stat"><small>Игровое время</small><strong id="clock">День 1, 00:00</strong></div></div></header>
 <main class="wrap" id="app"></main><nav class="nav" id="nav"></nav><div id="modalroot"></div><div id="toastroot" class="toast-stack" aria-live="polite"></div>
