@@ -629,6 +629,75 @@ html[data-ui-theme="white-gold"] #app .event::after{
  .car-visual span{font-size:42px!important}
 }
 
+
+/* Android safe-area, white-gold contrast and two-column phone shop */
+html,body{width:100%;min-height:100%;overflow-x:hidden}
+body{padding-top:env(safe-area-inset-top);padding-bottom:calc(104px + env(safe-area-inset-bottom))!important}
+#nav.nav{
+ position:fixed!important;left:0!important;right:0!important;bottom:0!important;
+ z-index:50!important;display:flex!important;flex-wrap:nowrap!important;
+ width:100%!important;min-height:calc(62px + env(safe-area-inset-bottom))!important;
+ padding:7px 5px calc(7px + env(safe-area-inset-bottom))!important;
+ box-sizing:border-box!important;overflow-x:auto!important;overscroll-behavior-x:contain;
+}
+#nav.nav button{flex:1 0 0!important;min-width:0!important;max-width:none!important;min-height:48px!important;padding:5px 2px!important;font-size:clamp(9px,2.7vw,11px)!important;white-space:nowrap!important}
+#nav.nav button span{font-size:19px!important;line-height:1.15!important;margin-bottom:2px!important}
+#nav.nav .navbadge{right:calc(50% - 19px)!important;top:0!important}
+#app{padding-bottom:8px}
+#marketcards.market-grid{
+ display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;
+ gap:9px!important;align-items:stretch!important;
+}
+#marketcards.market-grid>.card{
+ display:flex!important;flex-direction:column!important;min-width:0!important;
+ width:100%!important;max-width:100%!important;margin:0!important;
+ padding:9px!important;overflow:hidden!important;
+}
+#marketcards .phonehead{display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:6px!important;min-width:0!important}
+#marketcards .phonehead>*{min-width:0!important;max-width:100%!important}
+#marketcards .phoneicon{width:44px!important;height:54px!important;flex:0 0 auto!important}
+#marketcards .phonehead h3{font-size:clamp(11px,3.1vw,14px)!important;line-height:1.25!important;overflow-wrap:anywhere!important}
+#marketcards .price{font-size:clamp(12px,3.6vw,16px)!important;white-space:normal!important}
+#marketcards .tag{font-size:9px!important;padding:3px 5px!important}
+#marketcards .row{display:flex!important;flex-direction:column!important;gap:6px!important;margin-top:auto!important;padding-top:8px!important}
+#marketcards .row>*{flex:1 1 auto!important;width:100%!important;min-width:0!important}
+#marketcards .row .btn{font-size:clamp(10px,2.8vw,12px)!important;padding:9px 5px!important;white-space:normal!important}
+html[data-ui-theme="white-gold"] body{background:#f7f3e9!important;color:#29251d!important}
+html[data-ui-theme="white-gold"] header{background:#fffdf8!important;color:#29251d!important;border-color:#e5d8b8!important}
+html[data-ui-theme="white-gold"] #app .card,
+html[data-ui-theme="white-gold"] #app .statcard,
+html[data-ui-theme="white-gold"] #app .event,
+html[data-ui-theme="white-gold"] #app .workspace-panel,
+html[data-ui-theme="white-gold"] #app .product-card{
+ background:#fffdf8!important;background-image:none!important;color:#29251d!important;
+ border:1px solid #e6dcc3!important;box-shadow:0 2px 9px rgba(111,83,27,.08)!important;
+}
+html[data-ui-theme="white-gold"] #app .section,
+html[data-ui-theme="white-gold"] #app h1,
+html[data-ui-theme="white-gold"] #app h2,
+html[data-ui-theme="white-gold"] #app h3,
+html[data-ui-theme="white-gold"] #app b,
+html[data-ui-theme="white-gold"] #app strong{color:#30291d!important}
+html[data-ui-theme="white-gold"] #app .muted,
+html[data-ui-theme="white-gold"] #app .small{color:#756d5e!important}
+html[data-ui-theme="white-gold"] #app .price,
+html[data-ui-theme="white-gold"] #app [class*="price"]{color:#98701a!important}
+html[data-ui-theme="white-gold"] #app .btn{background:#b88b2d!important;color:#fff!important;border:1px solid #a77c25!important}
+html[data-ui-theme="white-gold"] #app .btn.secondary{background:#fffaf0!important;color:#765817!important;border:1px solid #d9c79d!important}
+html[data-ui-theme="white-gold"] #app .field{background:#fff!important;color:#29251d!important;border-color:#d9cba9!important}
+html[data-ui-theme="white-gold"] #nav.nav{background:#fffdf8!important;border-top:1px solid #e4d8bd!important;box-shadow:0 -3px 14px rgba(80,61,24,.10)!important}
+html[data-ui-theme="white-gold"] #nav.nav button{color:#766b55!important}
+html[data-ui-theme="white-gold"] #nav.nav button.active{background:#f5e9c9!important;color:#74520f!important;box-shadow:inset 0 0 0 1px #ddc47e!important}
+html[data-ui-theme="white-gold"] #nav.nav .navbadge{background:#c94c4c!important;color:#fff!important;border-color:#fffdf8!important}
+@media(max-width:370px){
+ #marketcards.market-grid{gap:6px!important}
+ #marketcards.market-grid>.card{padding:7px!important}
+ #marketcards .phoneicon{width:38px!important;height:48px!important}
+ #marketcards .row .btn{font-size:9px!important;padding:8px 3px!important}
+ #nav.nav button{font-size:8px!important}
+ #nav.nav button span{font-size:18px!important}
+}
+
 </style></head><body>
 <header><div class="brand">📱 PhoneMarket <span>Tycoon</span></div><div class="sub">СИМУЛЯТОР ТЕЛЕФОННОГО БИЗНЕСА</div><div class="topstats"><div class="stat"><small>Баланс</small><strong id="balance">1 000 ₽</strong></div><div class="stat"><small>Уровень</small><strong id="level">1 · 0 XP</strong></div><div class="stat"><small>Репутация</small><strong id="rep">5.00 ★</strong></div><div class="stat"><small>Игровое время</small><strong id="clock">День 1, 00:00</strong></div></div></header>
 <main class="wrap" id="app"></main><nav class="nav" id="nav"></nav><div id="modalroot"></div><div id="toastroot" class="toast-stack" aria-live="polite"></div>
